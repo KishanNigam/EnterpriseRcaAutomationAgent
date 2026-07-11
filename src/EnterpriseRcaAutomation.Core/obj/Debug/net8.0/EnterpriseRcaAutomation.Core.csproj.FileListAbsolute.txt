@@ -1,0 +1,11 @@
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\bin\Debug\net8.0\EnterpriseRcaAutomation.Core.deps.json
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\bin\Debug\net8.0\EnterpriseRcaAutomation.Core.dll
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\bin\Debug\net8.0\EnterpriseRcaAutomation.Core.pdb
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\EnterpriseRcaAutomation.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\EnterpriseRcaAutomation.Core.AssemblyInfoInputs.cache
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\EnterpriseRcaAutomation.Core.AssemblyInfo.cs
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\EnterpriseRcaAutomation.Core.csproj.CoreCompileInputs.cache
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\EnterpriseRcaAutomation.Core.dll
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\refint\EnterpriseRcaAutomation.Core.dll
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\EnterpriseRcaAutomation.Core.pdb
+C:\Users\nigam\Downloads\Kishan\EnterpriseRcaAutomationAgent\src\EnterpriseRcaAutomation.Core\obj\Debug\net8.0\ref\EnterpriseRcaAutomation.Core.dll
